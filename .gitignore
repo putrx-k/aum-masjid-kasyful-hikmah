@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Django
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+.env
+*.env.local
+!.env.example
+
+# Vercel & Build Artifacts
+.vercel/
+*.tsbuildinfo
+
+# Node / Frontend
+node_modules/
+dist/
+.next/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+~$*
