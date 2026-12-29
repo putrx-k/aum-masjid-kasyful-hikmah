@@ -6,7 +6,7 @@ Proyek Tugas 2 Mata Kuliah **Pemrograman Web berbasis Framework (TIF1336)**: mem
 
 ## Identitas Kelompok & Objek AUM
 
-- **Anggota Kelompok:** _(isi Nama dan NIM Anda di sini)_
+- **Anggota Kelompok:** _Alif Faiq Saputra (L200240226), Farih Abdillah (L200240234)_
 - **Objek AUM:** Masjid Kasyful Hikmah
 - **Jenis:** AUM Lainnya (Masjid Jami)
 - **Wilayah:** Dukuh Mandungan RT 03 / RW 10, Desa Trangsan, Kecamatan Gatak, Kabupaten Sukoharjo, Jawa Tengah 57557
